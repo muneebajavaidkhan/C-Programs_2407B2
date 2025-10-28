@@ -1,0 +1,7 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\BaseKeyword\bin\Debug\BaseKeyword.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\BaseKeyword\bin\Debug\BaseKeyword.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\BaseKeyword\bin\Debug\BaseKeyword.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\BaseKeyword\obj\Debug\BaseKeyword.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\BaseKeyword\obj\Debug\BaseKeyword.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\BaseKeyword\obj\Debug\BaseKeyword.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\BaseKeyword\obj\Debug\BaseKeyword.pdb

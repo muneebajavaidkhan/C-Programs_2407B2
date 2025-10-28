@@ -1,0 +1,8 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\bin\Debug\Ref_Out.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\bin\Debug\Ref_Out.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\bin\Debug\Ref_Out.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\obj\Debug\Ref_Out.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\obj\Debug\Ref_Out.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\obj\Debug\Ref_Out.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\obj\Debug\Ref_Out.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Ref_Out\obj\Debug\Ref_Out.exe.config

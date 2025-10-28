@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|c:\\users\\muniba\\desktop\\c#programs(2407b2)\\routing\\views\\user\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|solutionrelative:views\\user\\info.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|c:\\users\\muniba\\desktop\\c#programs(2407b2)\\routing\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|c:\\users\\muniba\\desktop\\c#programs(2407b2)\\routing\\views\\user\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|solutionrelative:views\\user\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|c:\\users\\muniba\\desktop\\c#programs(2407b2)\\routing\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|c:\\users\\muniba\\desktop\\c#programs(2407b2)\\routing\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{406A9E47-D9AE-4F4B-943D-6044AF090172}|Routing.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Info.cshtml",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Views\\User\\Info.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Info.cshtml",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Views\\User\\Info.cshtml",
+              "RelativeToolTip": "Views\\User\\Info.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T11:53:03.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Views\\User\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\About.cshtml",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Views\\User\\About.cshtml",
+              "RelativeToolTip": "Views\\User\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T11:34:39.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T11:33:48.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T11:33:12.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\C#Programs(2407B2)\\Routing\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T11:13:02.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\MultipleInheritence_usingInterface\bin\Debug\MultipleInheritence_usingInterface.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\MultipleInheritence_usingInterface\bin\Debug\MultipleInheritence_usingInterface.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\MultipleInheritence_usingInterface\bin\Debug\MultipleInheritence_usingInterface.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\MultipleInheritence_usingInterface\obj\Debug\MultipleInheritence_usingInterface.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\MultipleInheritence_usingInterface\obj\Debug\MultipleInheritence_usingInterface.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\MultipleInheritence_usingInterface\obj\Debug\MultipleInheritence_usingInterface.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\MultipleInheritence_usingInterface\obj\Debug\MultipleInheritence_usingInterface.pdb

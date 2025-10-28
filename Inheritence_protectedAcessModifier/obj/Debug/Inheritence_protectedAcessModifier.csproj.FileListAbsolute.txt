@@ -1,0 +1,7 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence_protectedAcessModifier\bin\Debug\Inheritence_protectedAcessModifier.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence_protectedAcessModifier\bin\Debug\Inheritence_protectedAcessModifier.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence_protectedAcessModifier\bin\Debug\Inheritence_protectedAcessModifier.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence_protectedAcessModifier\obj\Debug\Inheritence_protectedAcessModifier.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence_protectedAcessModifier\obj\Debug\Inheritence_protectedAcessModifier.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence_protectedAcessModifier\obj\Debug\Inheritence_protectedAcessModifier.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence_protectedAcessModifier\obj\Debug\Inheritence_protectedAcessModifier.pdb

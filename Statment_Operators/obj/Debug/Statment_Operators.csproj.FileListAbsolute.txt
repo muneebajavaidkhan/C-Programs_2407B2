@@ -1,0 +1,8 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\bin\Debug\Statment_Operators.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\bin\Debug\Statment_Operators.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\bin\Debug\Statment_Operators.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\obj\Debug\Statment_Operators.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\obj\Debug\Statment_Operators.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\obj\Debug\Statment_Operators.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\obj\Debug\Statment_Operators.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Statment_Operators\obj\Debug\Statment_Operators.exe.config

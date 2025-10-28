@@ -1,0 +1,8 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\bin\Debug\LoopStatment.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\bin\Debug\LoopStatment.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\bin\Debug\LoopStatment.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\obj\Debug\LoopStatment.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\obj\Debug\LoopStatment.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\obj\Debug\LoopStatment.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\obj\Debug\LoopStatment.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\LoopStatment\obj\Debug\LoopStatment.exe.config

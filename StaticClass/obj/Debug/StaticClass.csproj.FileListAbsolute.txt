@@ -1,0 +1,7 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\StaticClass\bin\Debug\StaticClass.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\StaticClass\bin\Debug\StaticClass.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\StaticClass\bin\Debug\StaticClass.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\StaticClass\obj\Debug\StaticClass.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\StaticClass\obj\Debug\StaticClass.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\StaticClass\obj\Debug\StaticClass.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\StaticClass\obj\Debug\StaticClass.pdb

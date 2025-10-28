@@ -1,0 +1,8 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\bin\Debug\Constructor_Destructor.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\bin\Debug\Constructor_Destructor.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\bin\Debug\Constructor_Destructor.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\obj\Debug\Constructor_Destructor.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\obj\Debug\Constructor_Destructor.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\obj\Debug\Constructor_Destructor.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\obj\Debug\Constructor_Destructor.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Constructor_Destructor\obj\Debug\Constructor_Destructor.exe.config

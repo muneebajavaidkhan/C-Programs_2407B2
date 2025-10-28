@@ -1,0 +1,7 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence\bin\Debug\Inheritence.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence\bin\Debug\Inheritence.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence\bin\Debug\Inheritence.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence\obj\Debug\Inheritence.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence\obj\Debug\Inheritence.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence\obj\Debug\Inheritence.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Inheritence\obj\Debug\Inheritence.pdb

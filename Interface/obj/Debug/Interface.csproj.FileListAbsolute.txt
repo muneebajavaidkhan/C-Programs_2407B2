@@ -1,0 +1,7 @@
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Interface\bin\Debug\Interface.exe.config
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Interface\bin\Debug\Interface.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Interface\bin\Debug\Interface.pdb
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Interface\obj\Debug\Interface.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Interface\obj\Debug\Interface.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Interface\obj\Debug\Interface.exe
+C:\Users\muniba\Desktop\C#Programs(2407B2)\Interface\obj\Debug\Interface.pdb
