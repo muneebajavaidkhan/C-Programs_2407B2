@@ -1,0 +1,8 @@
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\bin\Debug\Is_As_Operator.exe.config
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\bin\Debug\Is_As_Operator.exe
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\bin\Debug\Is_As_Operator.pdb
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\obj\Debug\Is_As_Operator.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\obj\Debug\Is_As_Operator.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\obj\Debug\Is_As_Operator.exe
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\obj\Debug\Is_As_Operator.pdb
+C:\Users\muniba\Desktop\2408B3(C#)\Is_As_Operator\obj\Debug\Is_As_Operator.exe.config

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\Properities_with_AccessModifiers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7639F816-7C29-44B5-B386-11C73D26DD2B}|Properities_with_AccessModifiers.csproj|c:\\users\\muniba\\desktop\\2408b3(c#)\\properities_with_accessmodifiers\\salarydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7639F816-7C29-44B5-B386-11C73D26DD2B}|Properities_with_AccessModifiers.csproj|solutionrelative:salarydetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SalaryDetails.cs",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\Properities_with_AccessModifiers\\SalaryDetails.cs",
+              "RelativeDocumentMoniker": "SalaryDetails.cs",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\Properities_with_AccessModifiers\\SalaryDetails.cs",
+              "RelativeToolTip": "SalaryDetails.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBUAAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T04:49:56.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

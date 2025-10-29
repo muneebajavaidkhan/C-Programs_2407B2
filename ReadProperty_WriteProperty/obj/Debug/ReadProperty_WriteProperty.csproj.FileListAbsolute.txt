@@ -1,0 +1,8 @@
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\bin\Debug\ReadProperty_WriteProperty.exe.config
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\bin\Debug\ReadProperty_WriteProperty.exe
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\bin\Debug\ReadProperty_WriteProperty.pdb
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\obj\Debug\ReadProperty_WriteProperty.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\obj\Debug\ReadProperty_WriteProperty.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\obj\Debug\ReadProperty_WriteProperty.exe
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\obj\Debug\ReadProperty_WriteProperty.pdb
+C:\Users\muniba\Desktop\2408B3(C#)\ReadProperty_WriteProperty\obj\Debug\ReadProperty_WriteProperty.exe.config

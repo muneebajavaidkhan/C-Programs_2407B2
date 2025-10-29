@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\ReadProperty_WriteProperty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B6CB05-3C9B-4EEB-B23E-C25541AF1F3C}|ReadProperty_WriteProperty.csproj|c:\\users\\muniba\\desktop\\2408b3(c#)\\readproperty_writeproperty\\bookstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B6CB05-3C9B-4EEB-B23E-C25541AF1F3C}|ReadProperty_WriteProperty.csproj|solutionrelative:bookstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B6CB05-3C9B-4EEB-B23E-C25541AF1F3C}|ReadProperty_WriteProperty.csproj|c:\\users\\muniba\\desktop\\2408b3(c#)\\readproperty_writeproperty\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B6CB05-3C9B-4EEB-B23E-C25541AF1F3C}|ReadProperty_WriteProperty.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\ReadProperty_WriteProperty\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\ReadProperty_WriteProperty\\Student.cs",
+              "RelativeToolTip": "Student.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T05:32:07.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookStore.cs",
+              "DocumentMoniker": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\ReadProperty_WriteProperty\\BookStore.cs",
+              "RelativeDocumentMoniker": "BookStore.cs",
+              "ToolTip": "C:\\Users\\muniba\\Desktop\\2408B3(C#)\\ReadProperty_WriteProperty\\BookStore.cs",
+              "RelativeToolTip": "BookStore.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T05:06:10.932Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\muniba\Desktop\2408B3(C#)\Properities_with_AccessModifiers\bin\Debug\Properities_with_AccessModifiers.exe.config
+C:\Users\muniba\Desktop\2408B3(C#)\Properities_with_AccessModifiers\bin\Debug\Properities_with_AccessModifiers.exe
+C:\Users\muniba\Desktop\2408B3(C#)\Properities_with_AccessModifiers\bin\Debug\Properities_with_AccessModifiers.pdb
+C:\Users\muniba\Desktop\2408B3(C#)\Properities_with_AccessModifiers\obj\Debug\Properities_with_AccessModifiers.csproj.AssemblyReference.cache
+C:\Users\muniba\Desktop\2408B3(C#)\Properities_with_AccessModifiers\obj\Debug\Properities_with_AccessModifiers.csproj.CoreCompileInputs.cache
+C:\Users\muniba\Desktop\2408B3(C#)\Properities_with_AccessModifiers\obj\Debug\Properities_with_AccessModifiers.exe
+C:\Users\muniba\Desktop\2408B3(C#)\Properities_with_AccessModifiers\obj\Debug\Properities_with_AccessModifiers.pdb
